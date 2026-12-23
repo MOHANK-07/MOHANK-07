@@ -2,21 +2,21 @@
   <img src="assets/banner.png" width="100%" alt="Building Intelligent Solutions with Generative AI, LLMs &amp; Agentic Workflows.">
 </p>
 
-<h2 align="center">About Me</h2>
+<h1>
+  <strong>I'm Mohan Kannan</strong><br>
+</h1>
 
 <p align="center">
-  <strong>Mohan Kannan · Aspiring AI Engineer</strong><br>
-  Machine Learning &nbsp;·&nbsp; Deep Learning &nbsp;·&nbsp; Generative AI &amp; LLMs
-</p>
 
-<p align="center">
-  I’m a B.Sc. Computer Science graduate building AI applications in Python.<br>
-  I’m learning how to build and evaluate deep learning models, LLMs and AI agents.
-</p>
+I am an aspiring AI/ML Engineer focused on building practical applications using Generative AI, Large Language Models (LLMs), and modern AI technologies.
 
-<p align="center">
-  My current project, <a href="https://github.com/MOHANK-07/poster-ai"><strong>PosterAI</strong></a>, is a multimodal poster generator.<br>
-  It turns a typed or spoken campaign brief into a downloadable poster.
+I have a foundation in Python, Machine Learning, Deep Learning, and Natural Language Processing, and I am developing hands-on skills in LLM application development, Retrieval-Augmented Generation (RAG), prompt engineering, and agentic workflows.
+
+One of my key projects is PosterAI, an AI-powered poster generation application. I have worked on connecting frontend and backend components, building APIs with FastAPI, orchestrating AI workflows with LangGraph, integrating AI model providers, handling provider failures through fallback mechanisms, and generating downloadable poster images through image processing.
+
+I have also explored LLM fine-tuning using Qwen2.5 and LoRA/PEFT, along with document retrieval and RAG techniques.
+
+I am currently looking for opportunities as a Fresher AI/ML Engineer or Generative AI Engineer, where I can contribute, learn from experienced engineers, and build useful AI-powered products.
 </p>
 
 <h2 align="center">Technology Stack</h2>
@@ -81,7 +81,7 @@
   <img src="assets/icons/playwright.png" width="88" alt="Playwright" title="Playwright">
 </p>
 
-<h2 align="center">Contact Me</h2>
+<h2 align="center">Contact</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohan-k-b41145414/"><img src="assets/icons/linkedin.png" width="125" alt="Connect with Mohan Kannan on LinkedIn"></a>&nbsp;
