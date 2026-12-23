@@ -1,94 +1,55 @@
-# Hi there 👋, I'm Mohan Kannan
+# Hi, I'm Mohan Kannan 👋
 
-### Aspiring AI Engineer | Machine Learning | Deep Learning | Generative AI & LLMs
+**Generative AI · Agentic AI · Machine Learning**  
+Dindigul, Tamil Nadu, India · [LinkedIn](https://www.linkedin.com/in/mohan-k-b41145414/) · [Email](mailto:mohank.exec@gmail.com)
 
-I'm a B.Sc. Computer Science graduate passionate about building intelligent applications using Artificial Intelligence and Machine Learning.
+I build AI applications in Python. My work spans multimodal workflows, language model fine-tuning and model evaluation. I like figuring out which parts of a task need a model and which are better handled with a few lines of code.
 
-Currently, I'm advancing my knowledge in **AI Engineering, Deep Learning, and Large Language Models (LLMs)** through hands-on projects and continuous learning.
+## 🚀 Current project
 
-- 🎓 Learning AI/ML through IIT Roorkee's online course.
-- 🤖 Completed Machine Learning and Deep Learning fundamentals.
-- 🧠 Studied CNN architectures, Transfer Learning, and Computer Vision.
-- 💬 Completed the **Generative AI with Large Language Models** course.
-- 🔬 Exploring Transformers, LLM fine-tuning, and Parameter-Efficient Fine-Tuning (PEFT).
-- 🚀 Currently building **An AI-powered Vocabulary Assistant** using a pretrained LLM and Prompt Tuning.
-- 🎯 Interested in LLM Engineering, Generative AI, RAG, AI Agents, and building real-world AI applications.
+### [PosterAI](https://github.com/MOHANK-07/poster-ai) — Multimodal poster generator
 
----
+PosterAI turns a typed or spoken campaign brief into a downloadable poster for a small business. I built the interface with Next.js and the stateless API with FastAPI.
 
-## 💻 Tech Stack
+- **Conditional routing** — LangGraph calls a vision model only when the user supplies a reference image.
+- **Image generation** — GPT-OSS 120B turns the brief and any visual notes into a prompt for FLUX.2 Klein 9B.
+- **Brand consistency** — Pillow places the original logo on the finished artwork so the image model never has to recreate it.
+- **Reliability** — I added fallbacks for temporary provider failures and tested both generation paths, previews and PNG downloads with pytest and Playwright.
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+## 🛠️ Selected projects
 
-### Machine Learning & Data Science
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+### [LexiMate](https://github.com/MOHANK-07/AI-powered-vocabulary-assistant-using-Qwen2.5-and-LoRA-fine-tuning) — LLM-based vocabulary assistant
 
-### Deep Learning & Computer Vision
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+I fine-tuned **Qwen2.5-0.5B-Instruct** to explain English words in plain language. Using LoRA through Hugging Face PEFT, I trained about **0.88% of the model's parameters** on an NVIDIA L4 GPU.
 
-### Generative AI & LLM Engineering
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![PEFT](https://img.shields.io/badge/PEFT-2C2C2C?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+- Prepared 466,357 word-definition pairs and trained on 373,085 examples.
+- Recorded a test loss of **1.034** on 46,636 held-out examples after one epoch.
 
-**Currently Exploring:** Prompt Tuning, Fine-Tuning, RAG, LangChain, MCP, and AI Agents.
+### [Loan Approval Prediction](https://github.com/MOHANK-07/loan-approval-ml) — Machine learning API
 
-### Data Visualization & Analysis
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-0C3C5C?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-239120?style=for-the-badge&logo=plotly&logoColor=white)
+I trained a stacking ensemble on a dataset of 4,269 loan applications and deployed it with FastAPI on Render. The API validates inputs with Pydantic and returns a prediction and its probability.
 
-### Databases & Tools
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+The deployed model correctly classified **843 of 854 held-out applications (98.71% accuracy)**. [Try the live demo](https://loan-approval-frontend-t6xc.onrender.com/)
 
----
+### [Face Recognition](https://github.com/MOHANK-07/face-recognition-using-inceptionresnetv1) — Computer vision
 
-## 🚀 Current Project
+I used PyTorch and FaceNet (InceptionResnetV1) to compare face embeddings with cosine similarity and distinguish registered users from unknown faces.
 
-### AI-Powered Vocabulary Assistant
+## 💻 Tools I use
 
-Building an AI-powered vocabulary assistant using a pretrained Large Language Model.
+| Area | Tools |
+| --- | --- |
+| AI workflows | LangGraph, LangChain, FastAPI, Pydantic |
+| LLM fine-tuning | PyTorch, Hugging Face Transformers, PEFT, LoRA, Google Colab |
+| Machine learning & data | scikit-learn, XGBoost, pandas, NumPy, Matplotlib, Seaborn |
+| Computer vision | OpenCV, Pillow, FaceNet |
+| Languages & web | Python, TypeScript, Next.js, SQL, MySQL |
+| Testing & deployment | pytest, Playwright, Git, Docker, Render |
 
-**Working with:**
-- Pretrained LLMs
-- Hugging Face Transformers
-- Dataset preparation and tokenization
-- Supervised Fine-Tuning (SFT)
-- Parameter-Efficient Fine-Tuning (PEFT)
-- Prompt Tuning
-- Model evaluation and inference
+## 📚 Background and interests
 
-**Goal:** Build an intelligent assistant that explains technical and general vocabulary in a structured, easy-to-understand format.
+I have a B.Sc. in Computer Science from GTN Arts College, Dindigul. I completed a four-month AI/ML program with iHUB DivyaSampark, IIT Roorkee, and Masai Learn, as well as *Generative AI with Large Language Models* from DeepLearning.AI on Coursera.
 
----
+I'm exploring how to check whether retrieved documents support an answer in a RAG system and how to connect agents to tools through the Model Context Protocol (MCP).
 
-## 📚 Learning Journey
-
-- Machine Learning Algorithms and Model Evaluation
-- Deep Learning and Neural Networks
-- CNN Architectures and Transfer Learning
-- Computer Vision
-- Transformer Architecture and Self-Attention
-- Generative AI and Large Language Models
-- LLM Fine-Tuning and Parameter-Efficient Training
-- Building and Deploying AI Applications
-
----
-
-## 📫 Let's Connect
-
-Feel free to connect with me for collaborations, discussions, and opportunities in AI, Machine Learning, and Generative AI.
-
-- **Email:** mohank.exec@gmail.com
-- **Location:** Dindigul, Tamil Nadu, India
+**I'm open to AI engineering roles and collaborations.** [Get in touch](mailto:mohank.exec@gmail.com)
