@@ -8,7 +8,7 @@
 
 <p align="center">
 
-I am an aspiring AI/ML Engineer focused on building practical applications using Generative AI, Large Language Models (LLMs), and modern AI technologies.
+I am an AI/ML Engineer focused on building practical applications using Generative AI, Large Language Models (LLMs), and modern AI technologies.
 
 I have a foundation in Python, Machine Learning, Deep Learning, and Natural Language Processing, and I am developing hands-on skills in LLM application development, Retrieval-Augmented Generation (RAG), prompt engineering, and agentic workflows.
 
